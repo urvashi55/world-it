@@ -1,0 +1,357 @@
+/* Enhanced Our Services Carousel - Fully Responsive */
+
+.carousel-container {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+    margin: 40px auto 0;
+    padding: 20px 0;
+    max-width: 1200px;
+    background: transparent;
+}
+
+.carousel-track {
+    display: flex;
+    transition: transform 0.6s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    gap: 20px;
+    padding: 0 10px;
+}
+
+.card {
+    flex: 0 0 calc(25% - 15px);
+    max-width: calc(25% - 15px);
+    background: #ffffff;
+    border-radius: 15px;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.08);
+    border: 1px solid #e8e8e8;
+    transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    position: relative;
+    overflow: hidden;
+}
+
+.card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 196, 107, 0.1), transparent);
+    transition: left 0.6s;
+}
+
+.card:hover::before {
+    left: 100%;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
+    border-color: var(--secondary-color);
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    transition: transform 0.4s ease;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    color: var(--dark-color1);
+    margin-bottom: 12px;
+    font-family: 'Philosopher', sans-serif;
+    transition: color 0.3s ease;
+}
+
+.card:hover h3 {
+    color: var(--secondary-color);
+}
+
+.card p {
+    font-size: 0.95rem;
+    color: #666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    min-height: 48px;
+}
+
+.card .as_btn {
+    background: linear-gradient(135deg, var(--secondary-color), #e6a84e);
+    border: none;
+    padding: 12px 25px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.card .as_btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 196, 107, 0.4);
+}
+
+/* Carousel Navigation Buttons */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 55px;
+    height: 55px;
+    background: rgba(255, 255, 255, 0.95);
+    border: 2px solid var(--secondary-color);
+    border-radius: 50%;
+    color: var(--secondary-color);
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.carousel-btn:hover {
+    background: var(--secondary-color);
+    color: white;
+    transform: translateY(-50%) scale(1.1);
+    box-shadow: 0 6px 20px rgba(255, 196, 107, 0.4);
+}
+
+.carousel-btn.prev {
+    left: -30px;
+}
+
+.carousel-btn.next {
+    right: -30px;
+}
+
+/* Large Desktop (1200px+) */
+@media (min-width: 1200px) {
+    .carousel-container {
+        max-width: 1400px;
+    }
+    
+    .card {
+        flex: 0 0 calc(25% - 15px);
+        max-width: calc(25% - 15px);
+    }
+    
+    .carousel-btn.prev {
+        left: -40px;
+    }
+    
+    .carousel-btn.next {
+        right: -40px;
+    }
+}
+
+/* Desktop (992px - 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+    .card {
+        flex: 0 0 calc(33.333% - 15px);
+        max-width: calc(33.333% - 15px);
+    }
+    
+    .carousel-btn.prev {
+        left: -25px;
+    }
+    
+    .carousel-btn.next {
+        right: -25px;
+    }
+}
+
+/* Tablet (768px - 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+    .carousel-container {
+        margin: 30px auto 0;
+        padding: 15px 0;
+    }
+    
+    .card {
+        flex: 0 0 calc(50% - 15px);
+        max-width: calc(50% - 15px);
+        padding: 20px 15px;
+    }
+    
+    .card img {
+        height: 160px;
+    }
+    
+    .card h3 {
+        font-size: 1.2rem;
+    }
+    
+    .card p {
+        font-size: 0.9rem;
+        min-height: 44px;
+    }
+    
+    .carousel-btn {
+        width: 50px;
+        height: 50px;
+        font-size: 16px;
+    }
+    
+    .carousel-btn.prev {
+        left: -20px;
+    }
+    
+    .carousel-btn.next {
+        right: -20px;
+    }
+}
+
+/* Mobile Large (576px - 767px) */
+@media (max-width: 767px) and (min-width: 576px) {
+    .carousel-container {
+        margin: 25px auto 0;
+        padding: 10px 0;
+    }
+    
+    .card {
+        flex: 0 0 calc(100% - 10px);
+        max-width: calc(100% - 10px);
+        padding: 20px;
+        margin: 0 5px;
+    }
+    
+    .card img {
+        height: 200px;
+    }
+    
+    .carousel-track {
+        gap: 10px;
+        padding: 0 5px;
+    }
+    
+    .carousel-btn {
+        display: none;
+    }
+}
+
+/* Mobile Small (up to 575px) */
+@media (max-width: 575px) {
+    .carousel-container {
+        margin: 20px auto 0;
+        padding: 10px 0;
+    }
+    
+    .card {
+        flex: 0 0 calc(100% - 10px);
+        max-width: calc(100% - 10px);
+        padding: 20px 15px;
+        margin: 0 5px;
+    }
+    
+    .card img {
+        height: 180px;
+        border-radius: 10px;
+    }
+    
+    .card h3 {
+        font-size: 1.1rem;
+        margin-bottom: 10px;
+    }
+    
+    .card p {
+        font-size: 0.85rem;
+        line-height: 1.5;
+        margin-bottom: 20px;
+        min-height: auto;
+    }
+    
+    .card .as_btn {
+        padding: 10px 20px;
+        font-size: 13px;
+        min-width: 120px;
+        height: 38px;
+    }
+    
+    .carousel-track {
+        gap: 10px;
+        padding: 0;
+    }
+    
+    .carousel-btn {
+        display: none;
+    }
+}
+
+/* Touch indicators for mobile */
+@media (max-width: 767px) {
+    .carousel-container::after {
+        content: "← Swipe to see more →";
+        display: block;
+        text-align: center;
+        font-size: 12px;
+        color: #999;
+        margin-top: 15px;
+        font-style: italic;
+    }
+}
+
+/* Smooth scrolling behavior for carousel */
+.carousel-track {
+    scroll-behavior: smooth;
+}
+
+/* Loading state */
+.carousel-container.loading .card {
+    opacity: 0.7;
+    pointer-events: none;
+}
+
+/* Focus states for accessibility */
+.carousel-btn:focus {
+    outline: 2px solid var(--secondary-color);
+    outline-offset: 2px;
+}
+
+.card:focus-within {
+    box-shadow: 0 0 0 2px var(--secondary-color);
+}
+
+/* Animation delays for staggered effect */
+.card:nth-child(1) { animation-delay: 0.1s; }
+.card:nth-child(2) { animation-delay: 0.2s; }
+.card:nth-child(3) { animation-delay: 0.3s; }
+.card:nth-child(4) { animation-delay: 0.4s; }
+
+/* Fade in animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeInUp 0.6s ease forwards;
+}
+
+/* High DPI displays */
+@media (-webkit-min-device-pixel-ratio: 2), (min-resolution: 192dpi) {
+    .card img {
+        image-rendering: -webkit-optimize-contrast;
+        image-rendering: crisp-edges;
+    }
+}
