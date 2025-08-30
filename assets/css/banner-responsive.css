@@ -1,0 +1,245 @@
+/* Banner/Hero Section Enhanced Responsive Styles */
+
+/* Banner wrapper improvements */
+.as_banner_wrapper {
+    position: relative;
+    min-height: 600px;
+}
+
+/* Banner slider positioning fixes */
+.as_banner_slider {
+    position: relative;
+    z-index: 2;
+}
+
+/* Responsive banner arrows */
+.as_banner_slider .slick-arrow {
+    position: absolute;
+    z-index: 10;
+    background: rgba(255, 255, 255, 0.2) !important;
+    border: 2px solid var(--secondary-color) !important;
+    color: #fff !important;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.as_banner_slider .slick-arrow:hover {
+    background: var(--secondary-color) !important;
+    border-color: var(--secondary-color) !important;
+}
+
+.as_banner_slider .slick-arrow:after {
+    display: none !important;
+}
+
+/* Desktop positioning */
+@media (min-width: 1200px) {
+    .as_banner_slider .slick-arrow.slick-prev {
+        left: -80px;
+    }
+    
+    .as_banner_slider .slick-arrow.slick-next {
+        right: -80px;
+    }
+}
+
+/* Tablet positioning */
+@media (max-width: 1199px) and (min-width: 992px) {
+    .as_banner_slider .slick-arrow.slick-prev {
+        left: 20px;
+    }
+    
+    .as_banner_slider .slick-arrow.slick-next {
+        right: 20px;
+    }
+}
+
+/* Mobile positioning */
+@media (max-width: 991px) {
+    .as_banner_wrapper {
+        padding: 120px 0 80px;
+        min-height: 500px;
+    }
+    
+    .as_banner_slider .slick-arrow {
+        width: 45px;
+        height: 45px;
+        font-size: 14px;
+        bottom: -70px;
+        top: auto;
+        transform: none;
+    }
+    
+    .as_banner_slider .slick-arrow.slick-prev {
+        left: calc(50% - 60px);
+    }
+    
+    .as_banner_slider .slick-arrow.slick-next {
+        right: calc(50% - 60px);
+    }
+    
+    .as_banner_detail {
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    
+    .as_banner_detail h1 {
+        font-size: 32px;
+        line-height: 40px;
+        margin-bottom: 15px;
+    }
+    
+    .as_banner_detail h5 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+    
+    .as_banner_detail p {
+        font-size: 14px;
+        line-height: 22px;
+        margin-bottom: 25px;
+    }
+    
+    .as_banner_img {
+        margin-top: 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    .as_banner_wrapper {
+        padding: 100px 0 70px;
+        min-height: 450px;
+    }
+    
+    .as_banner_slider .slick-arrow {
+        width: 40px;
+        height: 40px;
+        font-size: 12px;
+        bottom: -60px;
+    }
+    
+    .as_banner_slider .slick-arrow.slick-prev {
+        left: calc(50% - 50px);
+    }
+    
+    .as_banner_slider .slick-arrow.slick-next {
+        right: calc(50% - 50px);
+    }
+    
+    .as_banner_detail h1 {
+        font-size: 28px;
+        line-height: 36px;
+    }
+    
+    .as_banner_detail h5 {
+        font-size: 18px;
+    }
+    
+    .as_banner_img .as_hand_bg,
+    .as_banner_img .as_hand {
+        max-width: 280px;
+    }
+}
+
+@media (max-width: 576px) {
+    .as_banner_wrapper {
+        padding: 80px 0 60px;
+        min-height: 400px;
+    }
+    
+    .as_banner_slider .slick-arrow {
+        width: 35px;
+        height: 35px;
+        font-size: 10px;
+        bottom: -50px;
+    }
+    
+    .as_banner_slider .slick-arrow.slick-prev {
+        left: calc(50% - 40px);
+    }
+    
+    .as_banner_slider .slick-arrow.slick-next {
+        right: calc(50% - 40px);
+    }
+    
+    .as_banner_detail h1 {
+        font-size: 24px;
+        line-height: 32px;
+    }
+    
+    .as_banner_detail h5 {
+        font-size: 16px;
+    }
+    
+    .as_banner_detail p {
+        font-size: 13px;
+        line-height: 20px;
+    }
+    
+    .as_banner_img .as_hand_bg,
+    .as_banner_img .as_hand {
+        max-width: 240px;
+    }
+}
+
+/* Banner content responsive improvements */
+@media (max-width: 991px) {
+    .as_verticle_center {
+        flex-direction: column-reverse;
+    }
+    
+    .as_banner_img {
+        order: 1;
+        margin-bottom: 30px;
+    }
+    
+    .as_banner_detail {
+        order: 2;
+    }
+}
+
+/* Fix banner image scaling */
+.as_banner_img img {
+    max-width: 100%;
+    height: auto;
+}
+
+.as_banner_img .as_hand_bg {
+    width: 100%;
+    max-width: 400px;
+}
+
+.as_banner_img .as_hand {
+    width: 83%;
+    max-width: 330px;
+}
+
+/* Ensure proper spacing */
+.as_banner_slider .slick-list {
+    overflow: visible;
+}
+
+.as_banner_slider .slick-track {
+    display: flex;
+    align-items: center;
+}
+
+/* Animation improvements for mobile */
+@media (max-width: 768px) {
+    .as_banner_img .as_hand_bg {
+        animation: spin 15s infinite linear;
+    }
+    
+    .as_banner_detail .as_btn {
+        min-width: 140px;
+        height: 40px;
+        font-size: 13px;
+    }
+}

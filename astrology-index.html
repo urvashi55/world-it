@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Astrology</title>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- stylesheet -->
+    <link rel="stylesheet" href="assets/css/bootstrap.css">
+    <link href="assets/css/font.css" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="assets/js/plugin/slick/slick.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/js/plugin/select2/select2.min.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/js/plugin/airdatepicker/datepicker.min.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive.css"/>
+    <link rel="stylesheet" type="text/css" href="assets/css/responsive-fixes.css"/>
+</head>
+<body>
+    <div class="as_loader">
+        <img src="assets/images/loader.png" alt="" class="img-responsive">
+    </div> 
+    
+    <!-- header start -->
+    <div class="as_header_wrapper">
+        <div class="container-fluid">
+            <div class="as_info_detail">
+                <div class="row">
+                    <div class="col-lg-6 col-md-6">
+                        <ul>
+                            <li>
+                                <div class="as_infobox">
+                                    <span class="as_infoicon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+                                            <path fill="#ffffff" d="M7.5,0 C11.642,0 15,3.358 15,7.5 C15,11.642 11.642,15 7.5,15 C3.358,15 0,11.642 0,7.5 C0,3.358 3.358,0 7.5,0 Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="as_orange as_logintext">+91 9876543210</span>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="as_infobox">
+                                    <span class="as_infoicon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+                                            <path fill="#ffffff" d="M7.5,0 C11.642,0 15,3.358 15,7.5 C15,11.642 11.642,15 7.5,15 C3.358,15 0,11.642 0,7.5 C0,3.358 3.358,0 7.5,0 Z"/>
+                                        </svg>
+                                    </span>
+                                    <span class="as_orange as_logintext">info@astrolauncher.com</span>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="as_right_info">
+                            <ul>
+                                <li>
+                                    <a href="#" data-toggle="modal" data-target="#as_login">
+                                        <div class="as_infobox">
+                                            <span class="as_infoicon">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+                                                    <path fill="#ffffff" d="M7.5,0 C11.642,0 15,3.358 15,7.5 C15,11.642 11.642,15 7.5,15 C3.358,15 0,11.642 0,7.5 C0,3.358 3.358,0 7.5,0 Z"/>
+                                                </svg>
+                                            </span>
+                                            <span class="as_orange as_logintext">Login</span>
+                                        </div>
+                                    </a>
+                                </li>
+                                <li>
+                                    <a href="#" data-toggle="modal" data-target="#as_login">
+                                        <div class="as_infobox">
+                                            <span class="as_infoicon">
+                                                <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+                                                    <path fill="#ffffff" d="M7.5,0 C11.642,0 15,3.358 15,7.5 C15,11.642 11.642,15 7.5,15 C3.358,15 0,11.642 0,7.5 C0,3.358 3.358,0 7.5,0 Z"/>
+                                                </svg>
+                                            </span>
+                                            <span class="as_orange as_logintext">Register</span>
+                                        </div>
+                                    </a>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="as_header_detail">
+                <div class="row">
+                    <div class="col-lg-3 col-md-3">
+                        <div class="as_logo">
+                            <a href="index.php">
+                                <h2 class="logo-text">Astro Launcher</h2>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6">
+                        <div class="as_menu_wrapper">
+                            <!-- Hamburger Menu Toggle -->
+                            <div class="as_toggle">
+                                <span></span>
+                            </div>
+                            
+                            <div class="as_menu">
+                                <ul>
+                                    <li><a href="index.php" class="active">Home</a></li>
+                                    <li>
+                                        <a href="about.php">About</a>
+                                        <ul class="as_submenu">
+                                            <li><a href="about.php">About Us</a></li>
+                                            <li><a href="team.php">Our Team</a></li>
+                                        </ul>
+                                    </li>
+                                    <li>
+                                        <a href="services.php">Services</a>
+                                        <ul class="as_submenu">
+                                            <li><a href="services/horoscope.php">Horoscope</a></li>
+                                            <li><a href="services/palmistry.php">Palmistry</a></li>
+                                            <li><a href="services/numerology.php">Numerology</a></li>
+                                        </ul>
+                                    </li>
+                                    <li><a href="gemstones.php">Gemstones</a></li>
+                                    <li><a href="blog.php">Blog</a></li>
+                                    <li><a href="contact.php">Contact</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-3">
+                        <div class="as_right_info">
+                            <div class="as_search_wrapper">
+                                <input type="text" placeholder="Search here..." class="form-control">
+                                <a href="#" class="as_search">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15">
+                                        <path fill="#ffffff" d="M7.5,0 C11.642,0 15,3.358 15,7.5 C15,11.642 11.642,15 7.5,15 C3.358,15 0,11.642 0,7.5 C0,3.358 3.358,0 7.5,0 Z"/>
+                                    </svg>
+                                </a>
+                            </div>
+                            <div class="as_cart_wrapper">
+                                <span class="as_cart">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20" fill="#ffffff">
+                                        <path d="M3 1a1 1 0 000 2h1.22l.305 1.222a.997.997 0 00.01.042l1.358 5.43-.893.892C3.74 11.846 4.632 14 6.414 14H15a1 1 0 000-2H6.414l1-1H14a1 1 0 00.894-.553l3-6A1 1 0 0017 3H6.28l-.31-1.243A1 1 0 005 1H3zM16 16.5a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0zM6.5 18a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
+                                    </svg>
+                                    <span class="as_cartnumber">0</span>
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- header end -->
+      
+    <section class="as_banner_wrapper">
+        <div class="container">
+            <div class="row as_verticle_center">
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="as_banner_slider">
+                        <div class="as_banner_detail">
+                            <h5>Trust our experience</h5>
+                            <h1>Start control of your <br> professional destiny</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Voluptatibus voluptatem nesciunt in similique consectetur, pariatur debitis non magnam odio quisquam quis error fuga, molestias voluptate, dolorem labore ab delectus! Nesciunt?</p>
+                            <a href="appointments.html" class="as_btn">Contact Us</a>
+                        </div>
+                        <div class="as_banner_detail">
+                            <h5>What's Your Sign ?</h5>
+                            <h1>Read Your Daily <br> Horoscope Today</h1>
+                            <p>Consectetur adipiscing elit, sed do eiusmod tempor incididuesdeentiut labore etesde dolore magna aliquapspendisse and the gravida.</p>
+                            <a href="javascript:;" class="as_btn">Contact Us</a>
+                        </div>
+                        <div class="as_banner_detail">
+                            <h5>What's Your Sign ?</h5>
+                            <h1>Read Your Daily <br> Horoscope Today</h1>
+                            <p>Consectetur adipiscing elit, sed do eiusmod tempor incididuesdeentiut labore etesde dolore magna aliquapspendisse and the gravida.</p>
+                            <a href="javascript:;" class="as_btn">Contact Us</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 col-md-12 col-sm-12">
+                    <div class="as_banner_img text-center">
+                        <img src="assets/images/hand-img-2.png" alt="" class="img-responsive as_hand_bg">
+                        <img src="assets/images/baba.png" alt="" class="img-responsive as_hand">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <!-- OUR SERVICES SECTION START -->
+    <section class="as_horoscope_wrapper as_padderBottom80 as_padderTop80">
+        <div class="container">
+            <div class="col-lg-12 text-center">
+                <h1 class="as_heading as_heading_center">our services</h1>
+                <span><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="240" height="15" viewBox="0 0 240 15">
+                    <image id="Vector_Smart_Object" data-name="Vector Smart Object" width="240" height="15" xlink:href="data:img/png;base64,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"/>
+                </svg></span>
+                <p class="as_font14 as_padderTop20 as_padderBottom20">Consectetur adipiscing elit, sed do eiusmod tempor incididuesdeentiut labore <br>etesde dolore magna aliquapspendisse and the gravida.</p>
+            </div>
+
+            <div class="carousel-container">
+                <button class="carousel-btn prev">&#10094;</button>
+                <div class="carousel-track" id="carouselTrack">
+                    <!-- Service Cards -->
+                    <div class="card">
+                        <img src="assets/images/relationships.jpg" alt="Relationships">
+                        <h3>Relationships</h3>
+                        <p>Astrological guidance for deeper, fulfilling relationships in life.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/relationships.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/energy-balance.jpg" alt="Energy Balance">
+                        <h3>Energy Balance</h3>
+                        <p>Re-align your energies for better focus, peace, and inner harmony.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/energy-balance.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/career.png" alt="Career Guidance">
+                        <h3>Career Guidance</h3>
+                        <p>Explore your career destiny with personalized astrology readings.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/career-guidance.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/wealth-img.jpg" alt="Wealth Management">
+                        <h3>Wealth Management</h3>
+                        <p>Discover astrological paths to attract wealth and financial peace.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/wealth-management.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/health-remedies.jpg" alt="Health Remedies">
+                        <h3>Health Remedies</h3>
+                        <p>Improve wellness using Vedic and planetary health remedies.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/health-remedies.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <img src="assets/images/match-making.avif" alt="Match Making">
+                        <h3>Match Making</h3>
+                        <p>Find your ideal partner through expert astrological match analysis.</p>
+                        <div class="text-center as_padderTop30">
+                            <a href="services/match-making.php" class="as_btn">Read more</a>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next">&#10095;</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- JavaScript -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/slick-carousel/1.8.1/slick.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/select2/4.1.0-rc.0/js/select2.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-countto/1.2.0/jquery.countTo.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/air-datepicker/3.4.0/air-datepicker.min.js"></script>
+    <script src="assets/js/custom.js"></script>
+    <script src="assets/js/responsive-carousel.js"></script>
+
+</body>
+</html>
